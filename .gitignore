@@ -1,0 +1,51 @@
+```
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Python cache (if any Python components added later)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs (if any build processes added later)
+dist/
+build/
+target/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Local configuration
+.env*
+!.env.example
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
+```
